@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+
+@font-face {
+  font-family: 'Chicago Makers';
+  src: url('/fonts/ChicagoMakers.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Chicago Makers', serif;
+}
